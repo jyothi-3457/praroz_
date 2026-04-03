@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: url('image_ba845234.png') no-repeat center/cover;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-size: 28px;
+  color: orange;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.search-box input {
+  padding: 5px;
+}
+
+.search-box button {
+  background: orange;
+  border: none;
+  padding: 6px 10px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.content h1 span {
+  color: orange;
+}
+
+.join-btn {
+  background: orange;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+.login-box {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.login-box button {
+  width: 100%;
+  background: orange;
+  border: none;
+  padding: 10px;
+}
